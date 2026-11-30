@@ -7,8 +7,8 @@
 
 .business-card__photo {
   display: block;
-  width: 10rem;
-  height: 10rem;
+  width: 12rem;
+  height: 12rem;
   object-fit: cover;
   flex-shrink: 0;
   border-radius: 0.5rem;
@@ -49,6 +49,24 @@
   }
   .business-card__name {
     text-align: center;
+  }
+  .business-card__body {
+    text-align: center;
+  }
+  .business-card__columns {
+    gap: 2rem;
+  }
+  .business-card__column:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+  .business-card__column:last-child > * + * {
+    margin-top: 0;
+  }
+  .business-card__email {
+    flex-basis: 100%;
   }
 }
 
