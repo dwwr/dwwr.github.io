@@ -129,3 +129,9 @@
     max-height: calc(100dvh - 1rem);
   }
 }
+
+@media (max-width: 26rem) {
+  .project-image-carousel__viewport {
+    aspect-ratio: 16 / 15;
+  }
+}
