@@ -1,14 +1,13 @@
 {
   "order": 6,
   "title": "California LLC Field Manual",
-  "summary": "Knowledge guide to for those considering forming and running a California LLC — fee breakdown, tax calculator, and links to official sources.",
+  "summary": "A practical briefing on forming a California LLC for software engineering work. Includes a live cost estimator and a formation checklist. Not legal, tax, or insurance advice.",
   "details": [
-    "React + Vite",
-    "TypeScript + ESLint + Prettier",
-    "California SOS & FTB sources",
-    "Next.js SSG deployment",
-    "Storybook component docs",
-    "It is not legal, tax, or insurance advice"
+    "Next.js + React + TypeScript",
+    "Tailwind + Storybook",
+    "Cost estimator and formation checklist",
+    "California SOS, FTB, CDTFA, IRS, and SSA sources",
+    "Not legal, tax, or insurance advice"
   ],
   "links": {
     "live": "https://www.california-llc-guide.com/",

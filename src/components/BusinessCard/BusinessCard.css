@@ -43,8 +43,12 @@
     align-items: flex-start;
   }
   .business-card__photo {
-    width: 5rem;
-    height: 5rem;
+    width: 10rem;
+    height: 10rem;
+    align-self: center;
+  }
+  .business-card__name {
+    text-align: center;
   }
 }
 

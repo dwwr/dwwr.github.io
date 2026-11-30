@@ -1,7 +1,7 @@
 {
   "order": 2,
   "title": "Prefection",
-  "summary": "UI elements inspired by the Hitchhiker's Guide, as portrayed in the 2005 film.",
+  "summary": "UI elements inspired by the Hitchhiker's Guide, as portrayed in the 2005 film. Animated with anime.js & documented in Storybook.",
   "details": ["React 19", "TypeScript", "Vite", "Emotion", "anime.js", "Storybook 10", "Vercel"],
   "links": {
     "github": "https://github.com/dwwr/prefection-ui",

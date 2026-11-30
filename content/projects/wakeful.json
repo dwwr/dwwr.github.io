@@ -1,0 +1,10 @@
+{
+  "order": 9,
+  "title": "Wakeful",
+  "summary": "A small macOS LaunchAgent that keeps the display awake while Grok Bot is using the microphone.",
+  "details": ["Bash + launchd", "pmset assertions + caffeinate", "macOS only"],
+  "links": {
+    "github": "https://github.com/dwwr/wakeful",
+    "release": "https://github.com/dwwr/wakeful/releases"
+  }
+}

@@ -1,14 +1,14 @@
 {
   "order": 5,
   "title": "Compare Magnitude",
-  "summary": "Educational calculator comparing earthquake magnitudes — analyze amplitude, energy, and seismic moment.",
+  "summary": "An educational calculator that compares two earthquake magnitudes and shows why a jump of one is 10× the amplitude but about 32× the radiated energy — two different logarithms. SVG traces and charts, with the formulas cited.",
   "details": [
-    "React + Vite",
-    "TypeScript + ESLint + Prettier",
-    "custom native SVG animations",
+    "Next.js + React + TypeScript",
+    "Tailwind + Storybook",
+    "Custom SVG waveforms",
     "Interactive charts",
-    "Static deployment",
-    "ed-tech concept"
+    "Kanamori / Hanks & Kanamori formulas",
+    "Educational estimates"
   ],
   "links": {
     "live": "https://www.compare-magnitude.com/",
