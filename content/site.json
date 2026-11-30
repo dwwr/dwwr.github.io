@@ -12,6 +12,7 @@
       "label": "About",
       "items": [
         { "kind": "text", "text": "Senior Fullstack Software Engineer" },
+        { "kind": "text", "text": "B.A., Lewis & Clark College" },
         { "kind": "text", "text": "Based in Los Angeles" },
         { "kind": "text", "text": "English, Spanish, & German Speaker" }
       ]
@@ -26,8 +27,8 @@
           "label": "Stack Overflow",
           "href": "https://stackoverflow.com/users/15891793/sweetbabyd"
         },
-        { "kind": "email", "email": "dwwarnerreyes@gmail.com" },
-        { "kind": "link", "label": "Buy Me a Coffee", "href": "https://buymeacoffee.com/dwwr" }
+        { "kind": "link", "label": "Buy Me a Coffee", "href": "https://buymeacoffee.com/dwwr" },
+        { "kind": "email", "email": "dwwarnerreyes@gmail.com" }
       ]
     }
   ],
