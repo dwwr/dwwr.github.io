@@ -1,7 +1,7 @@
 {
   "order": 3,
   "title": "Instrumental Design System",
-  "summary": "React component library inspired by Evangelion UI — complex readouts, charts, and display primitives evoking the aesthetic of the anime.",
+  "summary": "A React component library of Evangelion-inspired readouts, charts, displays, and timers, mapped out in Storybook. Data-driven components with custom animations that match how the UI behaves in the anime.",
   "details": [
     "React + Vite",
     "TypeScript + ESLint + Prettier",

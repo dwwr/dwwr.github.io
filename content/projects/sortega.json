@@ -1,14 +1,14 @@
 {
   "order": 4,
   "title": "Sortega",
-  "summary": "Browser extension for cleaning & sorting bookmarks with a swipe-based UX- to sort, keep, or delete bookmarks. \"Next!\"",
+  "summary": "A Chrome and Firefox desktop extension for cleaning out bookmarks. You swipe through them Tinder-style — keep into a folder, delete, or skip — with session undo. \"Next!\" Live demo included.",
   "details": [
-    "WebExtension APIs",
+    "Chrome + Firefox (desktop)",
     "React + Vite",
-    "TypeScript + ESLint + Prettier",
-    "Swipe-based UX a la Tinder",
-    "Folder filing workflow",
-    "Vercel deployment"
+    "WebExtension APIs",
+    "Swipe-based UX (Tinder-style)",
+    "Folder filing and trash with undo",
+    "Hostable demo on Vercel"
   ],
   "links": {
     "live": "https://sortega.vercel.app/",
