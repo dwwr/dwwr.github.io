@@ -16,7 +16,7 @@
   },
   "images": [
     {
-      "src": "/images/projects/instrumental/instrumental1.png",
+      "src": "/images/projects/instrumental/instrumental1.webp",
       "alt": "Instrumental readout component"
     },
     {
@@ -24,16 +24,16 @@
       "alt": "Instrumental hexagon display"
     },
     {
-      "src": "/images/projects/instrumental/instrumental3.png",
+      "src": "/images/projects/instrumental/instrumental3.webp",
       "alt": "Instrumental chart component"
     },
-    { "src": "/images/projects/instrumental/instrumental4.png", "alt": "Instrumental data label" },
+    { "src": "/images/projects/instrumental/instrumental4.webp", "alt": "Instrumental data label" },
     {
-      "src": "/images/projects/instrumental/instrumental5.png",
+      "src": "/images/projects/instrumental/instrumental5.webp",
       "alt": "Instrumental seven-segment display"
     },
     {
-      "src": "/images/projects/instrumental/instrumental6.png",
+      "src": "/images/projects/instrumental/instrumental6.webp",
       "alt": "Instrumental active time remaining timer"
     },
     {
